@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <h1 id="demo"></h1> 
+   <h1 id="demo1"></h1>
+   <script>
+     var student1={
+        name:"Chintu",
+        age:2,
+        city:"Delhi",
+        favcolor:"blue"
+     };
+      var student2 = {
+            name: "Bunty",
+            age: 7,
+            city: "Chandigarh",
+            favcolor: "red"
+        };
+   document.getElementById("demo").innerHTML ="My name is " + student1.name + " and I live in " + student1.city + ". I am " + student1.age + " years old.";
+   document.getElementById("demo1").innerHTML = "My friend's name is " + student2.name + " and he lives in " + student2.city + ". He is " + student2.age + " years old.";
+   </script>
+</body>
+</html>
